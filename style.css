@@ -1,0 +1,65 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(160deg, #0f172a, #1e1b4b);
+  color: #e2e8f0;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+header { text-align: center; margin-bottom: 28px; }
+h1 { font-size: 2.4rem; }
+.subtitle { color: #94a3b8; margin-top: 8px; }
+
+/* Заголовок раздела "Все идеи" */
+.section-title {
+  max-width: 960px;
+  margin: 0 auto 16px;
+  font-size: 1.4rem;
+  color: #c4b5fd;
+}
+
+/* Сетка карточек */
+#list {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-4px); }
+
+.card .emoji { font-size: 2.5rem; }
+.card h2 { font-size: 1.2rem; }
+.card .note { color: #94a3b8; font-size: 0.9rem; }
+.card .bottom {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card .price { font-weight: bold; font-size: 1.1rem; }
+.card .stars { color: #facc15; }
+.card a {
+  text-align: center;
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+  border-radius: 10px;
+}
+.card a:hover { background: #7c3aed; }
+
+#summary { text-align: center; margin-top: 32px; color: #94a3b8; }
